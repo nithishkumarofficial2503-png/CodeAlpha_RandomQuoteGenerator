@@ -1,0 +1,722 @@
+[
+  {
+    "id": 1,
+    "quote": "The only way to do great work is to love what you do.",
+    "author": "Steve Jobs",
+    "category": "motivation"
+  },
+  {
+    "id": 2,
+    "quote": "Innovation distinguishes between a leader and a follower.",
+    "author": "Steve Jobs",
+    "category": "leadership"
+  },
+  {
+    "id": 3,
+    "quote": "Stay hungry, stay foolish.",
+    "author": "Steve Jobs",
+    "category": "motivation"
+  },
+  {
+    "id": 4,
+    "quote": "Life is what happens when you're busy making other plans.",
+    "author": "John Lennon",
+    "category": "life"
+  },
+  {
+    "id": 5,
+    "quote": "The purpose of our lives is to be happy.",
+    "author": "Dalai Lama",
+    "category": "happiness"
+  },
+  {
+    "id": 6,
+    "quote": "Get busy living or get busy dying.",
+    "author": "Stephen King",
+    "category": "life"
+  },
+  {
+    "id": 7,
+    "quote": "You only live once, but if you do it right, once is enough.",
+    "author": "Mae West",
+    "category": "life"
+  },
+  {
+    "id": 8,
+    "quote": "In the middle of every difficulty lies opportunity.",
+    "author": "Albert Einstein",
+    "category": "motivation"
+  },
+  {
+    "id": 9,
+    "quote": "The mind is everything. What you think you become.",
+    "author": "Buddha",
+    "category": "wisdom"
+  },
+  {
+    "id": 10,
+    "quote": "The best time to plant a tree was 20 years ago. The second best time is now.",
+    "author": "Chinese Proverb",
+    "category": "wisdom"
+  },
+  {
+    "id": 11,
+    "quote": "An unexamined life is not worth living.",
+    "author": "Socrates",
+    "category": "wisdom"
+  },
+  {
+    "id": 12,
+    "quote": "Eighty percent of success is showing up.",
+    "author": "Woody Allen",
+    "category": "success"
+  },
+  {
+    "id": 13,
+    "quote": "Your time is limited, don't waste it living someone else's life.",
+    "author": "Steve Jobs",
+    "category": "life"
+  },
+  {
+    "id": 14,
+    "quote": "The only impossible journey is the one you never begin.",
+    "author": "Tony Robbins",
+    "category": "motivation"
+  },
+  {
+    "id": 15,
+    "quote": "Success is not final, failure is not fatal: it is the courage to continue that counts.",
+    "author": "Winston Churchill",
+    "category": "success"
+  },
+  {
+    "id": 16,
+    "quote": "It is during our darkest moments that we must focus to see the light.",
+    "author": "Aristotle",
+    "category": "motivation"
+  },
+  {
+    "id": 17,
+    "quote": "The way to get started is to quit talking and begin doing.",
+    "author": "Walt Disney",
+    "category": "motivation"
+  },
+  {
+    "id": 18,
+    "quote": "Don't let yesterday take up too much of today.",
+    "author": "Will Rogers",
+    "category": "life"
+  },
+  {
+    "id": 19,
+    "quote": "You learn more from failure than from success. Don't let it stop you. Failure builds character.",
+    "author": "Unknown",
+    "category": "learning"
+  },
+  {
+    "id": 20,
+    "quote": "It's not whether you get knocked down, it's whether you get up.",
+    "author": "Vince Lombardi",
+    "category": "motivation"
+  },
+  {
+    "id": 21,
+    "quote": "People who are crazy enough to think they can change the world are the ones who do.",
+    "author": "Rob Siltanen",
+    "category": "motivation"
+  },
+  {
+    "id": 22,
+    "quote": "Whether you think you can or you think you can't, you're right.",
+    "author": "Henry Ford",
+    "category": "motivation"
+  },
+  {
+    "id": 23,
+    "quote": "The best revenge is massive success.",
+    "author": "Frank Sinatra",
+    "category": "success"
+  },
+  {
+    "id": 24,
+    "quote": "I have not failed. I've just found 10,000 ways that won't work.",
+    "author": "Thomas Edison",
+    "category": "learning"
+  },
+  {
+    "id": 25,
+    "quote": "A person who never made a mistake never tried anything new.",
+    "author": "Albert Einstein",
+    "category": "learning"
+  },
+  {
+    "id": 26,
+    "quote": "The secret of getting ahead is getting started.",
+    "author": "Mark Twain",
+    "category": "motivation"
+  },
+  {
+    "id": 27,
+    "quote": "Quality is not an act, it is a habit.",
+    "author": "Aristotle",
+    "category": "wisdom"
+  },
+  {
+    "id": 28,
+    "quote": "If you want to lift yourself up, lift up someone else.",
+    "author": "Booker T. Washington",
+    "category": "leadership"
+  },
+  {
+    "id": 29,
+    "quote": "Happiness is not something ready made. It comes from your own actions.",
+    "author": "Dalai Lama",
+    "category": "happiness"
+  },
+  {
+    "id": 30,
+    "quote": "Everything you've ever wanted is on the other side of fear.",
+    "author": "George Addair",
+    "category": "motivation"
+  },
+  {
+    "id": 31,
+    "quote": "The only limit to our realization of tomorrow will be our doubts of today.",
+    "author": "Franklin D. Roosevelt",
+    "category": "motivation"
+  },
+  {
+    "id": 32,
+    "quote": "Do what you can, with what you have, where you are.",
+    "author": "Theodore Roosevelt",
+    "category": "motivation"
+  },
+  {
+    "id": 33,
+    "quote": "Success usually comes to those who are too busy to be looking for it.",
+    "author": "Henry David Thoreau",
+    "category": "success"
+  },
+  {
+    "id": 34,
+    "quote": "Don't be afraid to give up the good to go for the great.",
+    "author": "John D. Rockefeller",
+    "category": "success"
+  },
+  {
+    "id": 35,
+    "quote": "I find that the harder I work, the more luck I seem to have.",
+    "author": "Thomas Jefferson",
+    "category": "success"
+  },
+  {
+    "id": 36,
+    "quote": "The future belongs to those who believe in the beauty of their dreams.",
+    "author": "Eleanor Roosevelt",
+    "category": "motivation"
+  },
+  {
+    "id": 37,
+    "quote": "It is never too late to be what you might have been.",
+    "author": "George Eliot",
+    "category": "life"
+  },
+  {
+    "id": 38,
+    "quote": "If you look at what you have in life, you'll always have more.",
+    "author": "Oprah Winfrey",
+    "category": "happiness"
+  },
+  {
+    "id": 39,
+    "quote": "The greatest glory in living lies not in never falling, but in rising every time we fall.",
+    "author": "Nelson Mandela",
+    "category": "motivation"
+  },
+  {
+    "id": 40,
+    "quote": "Live in the sunshine, swim the sea, drink the wild air.",
+    "author": "Ralph Waldo Emerson",
+    "category": "happiness"
+  },
+  {
+    "id": 41,
+    "quote": "The only thing we have to fear is fear itself.",
+    "author": "Franklin D. Roosevelt",
+    "category": "wisdom"
+  },
+  {
+    "id": 42,
+    "quote": "Act as if what you do makes a difference. It does.",
+    "author": "William James",
+    "category": "motivation"
+  },
+  {
+    "id": 43,
+    "quote": "What lies behind us and what lies before us are tiny matters compared to what lies within us.",
+    "author": "Ralph Waldo Emerson",
+    "category": "wisdom"
+  },
+  {
+    "id": 44,
+    "quote": "Happiness depends upon ourselves.",
+    "author": "Aristotle",
+    "category": "happiness"
+  },
+  {
+    "id": 45,
+    "quote": "The best and most beautiful things in the world cannot be seen or even touched — they must be felt with the heart.",
+    "author": "Helen Keller",
+    "category": "life"
+  },
+  {
+    "id": 46,
+    "quote": "Believe you can and you're halfway there.",
+    "author": "Theodore Roosevelt",
+    "category": "motivation"
+  },
+  {
+    "id": 47,
+    "quote": "The only person you are destined to become is the person you decide to be.",
+    "author": "Ralph Waldo Emerson",
+    "category": "life"
+  },
+  {
+    "id": 48,
+    "quote": "Education is the most powerful weapon which you can use to change the world.",
+    "author": "Nelson Mandela",
+    "category": "learning"
+  },
+  {
+    "id": 49,
+    "quote": "The more that you read, the more things you will know. The more that you learn, the more places you'll go.",
+    "author": "Dr. Seuss",
+    "category": "learning"
+  },
+  {
+    "id": 50,
+    "quote": "Tell me and I forget. Teach me and I remember. Involve me and I learn.",
+    "author": "Benjamin Franklin",
+    "category": "learning"
+  },
+  {
+    "id": 51,
+    "quote": "Any fool can write code that a computer can understand. Good programmers write code that humans can understand.",
+    "author": "Martin Fowler",
+    "category": "programming"
+  },
+  {
+    "id": 52,
+    "quote": "First, solve the problem. Then, write the code.",
+    "author": "John Johnson",
+    "category": "programming"
+  },
+  {
+    "id": 53,
+    "quote": "Code is like humor. When you have to explain it, it's bad.",
+    "author": "Cory House",
+    "category": "programming"
+  },
+  {
+    "id": 54,
+    "quote": "Simplicity is the soul of efficiency.",
+    "author": "Austin Freeman",
+    "category": "programming"
+  },
+  {
+    "id": 55,
+    "quote": "Make it work, make it right, make it fast.",
+    "author": "Kent Beck",
+    "category": "programming"
+  },
+  {
+    "id": 56,
+    "quote": "The best error message is the one that never shows up.",
+    "author": "Thomas Fuchs",
+    "category": "programming"
+  },
+  {
+    "id": 57,
+    "quote": "Programming isn't about what you know; it's about what you can figure out.",
+    "author": "Chris Pine",
+    "category": "programming"
+  },
+  {
+    "id": 58,
+    "quote": "The most damaging phrase in the language is 'We've always done it this way.'",
+    "author": "Grace Hopper",
+    "category": "programming"
+  },
+  {
+    "id": 59,
+    "quote": "Talk is cheap. Show me the code.",
+    "author": "Linus Torvalds",
+    "category": "programming"
+  },
+  {
+    "id": 60,
+    "quote": "Programs must be written for people to read, and only incidentally for machines to execute.",
+    "author": "Harold Abelson",
+    "category": "programming"
+  },
+  {
+    "id": 61,
+    "quote": "A leader is one who knows the way, goes the way, and shows the way.",
+    "author": "John C. Maxwell",
+    "category": "leadership"
+  },
+  {
+    "id": 62,
+    "quote": "The greatest leader is not the one who does the greatest things, but the one who gets people to do the greatest things.",
+    "author": "Ronald Reagan",
+    "category": "leadership"
+  },
+  {
+    "id": 63,
+    "quote": "Leadership is not about being in charge. It is about taking care of those in your charge.",
+    "author": "Simon Sinek",
+    "category": "leadership"
+  },
+  {
+    "id": 64,
+    "quote": "Before you are a leader, success is all about growing yourself. When you become a leader, success is all about growing others.",
+    "author": "Jack Welch",
+    "category": "leadership"
+  },
+  {
+    "id": 65,
+    "quote": "A genuine leader is not a searcher for consensus but a molder of consensus.",
+    "author": "Martin Luther King Jr.",
+    "category": "leadership"
+  },
+  {
+    "id": 66,
+    "quote": "The task of the leader is to get their people from where they are to where they have not been.",
+    "author": "Henry Kissinger",
+    "category": "leadership"
+  },
+  {
+    "id": 67,
+    "quote": "Management is doing things right; leadership is doing the right things.",
+    "author": "Peter Drucker",
+    "category": "leadership"
+  },
+  {
+    "id": 68,
+    "quote": "The measure of intelligence is the ability to change.",
+    "author": "Albert Einstein",
+    "category": "wisdom"
+  },
+  {
+    "id": 69,
+    "quote": "Knowing yourself is the beginning of all wisdom.",
+    "author": "Aristotle",
+    "category": "wisdom"
+  },
+  {
+    "id": 70,
+    "quote": "The only true wisdom is in knowing you know nothing.",
+    "author": "Socrates",
+    "category": "wisdom"
+  },
+  {
+    "id": 71,
+    "quote": "Turn your wounds into wisdom.",
+    "author": "Oprah Winfrey",
+    "category": "wisdom"
+  },
+  {
+    "id": 72,
+    "quote": "The fool doth think he is wise, but the wise man knows himself to be a fool.",
+    "author": "William Shakespeare",
+    "category": "wisdom"
+  },
+  {
+    "id": 73,
+    "quote": "It is the mark of an educated mind to be able to entertain a thought without accepting it.",
+    "author": "Aristotle",
+    "category": "wisdom"
+  },
+  {
+    "id": 74,
+    "quote": "Happiness is a warm puppy.",
+    "author": "Charles M. Schulz",
+    "category": "happiness"
+  },
+  {
+    "id": 75,
+    "quote": "The most wasted of days is one without laughter.",
+    "author": "E.E. Cummings",
+    "category": "happiness"
+  },
+  {
+    "id": 76,
+    "quote": "Count your age by friends, not years. Count your life by smiles, not tears.",
+    "author": "John Lennon",
+    "category": "happiness"
+  },
+  {
+    "id": 77,
+    "quote": "Be happy for this moment. This moment is your life.",
+    "author": "Omar Khayyam",
+    "category": "happiness"
+  },
+  {
+    "id": 78,
+    "quote": "Happiness is not by chance, but by choice.",
+    "author": "Jim Rohn",
+    "category": "happiness"
+  },
+  {
+    "id": 79,
+    "quote": "Success is walking from failure to failure with no loss of enthusiasm.",
+    "author": "Winston Churchill",
+    "category": "success"
+  },
+  {
+    "id": 80,
+    "quote": "The road to success and the road to failure are almost exactly the same.",
+    "author": "Colin R. Davis",
+    "category": "success"
+  },
+  {
+    "id": 81,
+    "quote": "Success is not the key to happiness. Happiness is the key to success.",
+    "author": "Albert Schweitzer",
+    "category": "success"
+  },
+  {
+    "id": 82,
+    "quote": "Don't be distracted by criticism. Remember, the only taste of success some people get is to take a bite out of you.",
+    "author": "Zig Ziglar",
+    "category": "success"
+  },
+  {
+    "id": 83,
+    "quote": "There are no secrets to success. It is the result of preparation, hard work, and learning from failure.",
+    "author": "Colin Powell",
+    "category": "success"
+  },
+  {
+    "id": 84,
+    "quote": "Success is going from failure to failure without losing your enthusiasm.",
+    "author": "Abraham Lincoln",
+    "category": "success"
+  },
+  {
+    "id": 85,
+    "quote": "In three words I can sum up everything I've learned about life: it goes on.",
+    "author": "Robert Frost",
+    "category": "life"
+  },
+  {
+    "id": 86,
+    "quote": "Life is really simple, but we insist on making it complicated.",
+    "author": "Confucius",
+    "category": "life"
+  },
+  {
+    "id": 87,
+    "quote": "Life is 10% what happens to us and 90% how we react to it.",
+    "author": "Charles R. Swindoll",
+    "category": "life"
+  },
+  {
+    "id": 88,
+    "quote": "The unexamined life is not worth living.",
+    "author": "Socrates",
+    "category": "life"
+  },
+  {
+    "id": 89,
+    "quote": "Life is either a daring adventure or nothing at all.",
+    "author": "Helen Keller",
+    "category": "life"
+  },
+  {
+    "id": 90,
+    "quote": "Live as if you were to die tomorrow. Learn as if you were to live forever.",
+    "author": "Mahatma Gandhi",
+    "category": "learning"
+  },
+  {
+    "id": 91,
+    "quote": "The capacity to learn is a gift; the ability to learn is a skill; the willingness to learn is a choice.",
+    "author": "Brian Herbert",
+    "category": "learning"
+  },
+  {
+    "id": 92,
+    "quote": "Anyone who stops learning is old, whether at twenty or eighty.",
+    "author": "Henry Ford",
+    "category": "learning"
+  },
+  {
+    "id": 93,
+    "quote": "Learning never exhausts the mind.",
+    "author": "Leonardo da Vinci",
+    "category": "learning"
+  },
+  {
+    "id": 94,
+    "quote": "The beautiful thing about learning is that nobody can take it away from you.",
+    "author": "B.B. King",
+    "category": "learning"
+  },
+  {
+    "id": 95,
+    "quote": "Intellectual growth should commence at birth and cease only at death.",
+    "author": "Albert Einstein",
+    "category": "learning"
+  },
+  {
+    "id": 96,
+    "quote": "Debugging is twice as hard as writing the code in the first place.",
+    "author": "Brian Kernighan",
+    "category": "programming"
+  },
+  {
+    "id": 97,
+    "quote": "Software is a great combination between artistry and engineering.",
+    "author": "Bill Gates",
+    "category": "programming"
+  },
+  {
+    "id": 98,
+    "quote": "Java is to JavaScript what car is to carpet.",
+    "author": "Chris Heilmann",
+    "category": "programming"
+  },
+  {
+    "id": 99,
+    "quote": "Perfection is not attainable, but if we chase perfection we can catch excellence.",
+    "author": "Vince Lombardi",
+    "category": "motivation"
+  },
+  {
+    "id": 100,
+    "quote": "What we achieve inwardly will change outer reality.",
+    "author": "Plutarch",
+    "category": "wisdom"
+  },
+  {
+    "id": 101,
+    "quote": "The journey of a thousand miles begins with one step.",
+    "author": "Lao Tzu",
+    "category": "motivation"
+  },
+  {
+    "id": 102,
+    "quote": "He who has a why to live can bear almost any how.",
+    "author": "Friedrich Nietzsche",
+    "category": "wisdom"
+  },
+  {
+    "id": 103,
+    "quote": "You miss 100% of the shots you don't take.",
+    "author": "Wayne Gretzky",
+    "category": "motivation"
+  },
+  {
+    "id": 104,
+    "quote": "Strive not to be a success, but rather to be of value.",
+    "author": "Albert Einstein",
+    "category": "success"
+  },
+  {
+    "id": 105,
+    "quote": "The best way to predict the future is to create it.",
+    "author": "Peter Drucker",
+    "category": "leadership"
+  },
+  {
+    "id": 106,
+    "quote": "If you want something you've never had, you must be willing to do something you've never done.",
+    "author": "Thomas Jefferson",
+    "category": "motivation"
+  },
+  {
+    "id": 107,
+    "quote": "Not how long, but how well you have lived is the main thing.",
+    "author": "Seneca",
+    "category": "life"
+  },
+  {
+    "id": 108,
+    "quote": "Be yourself; everyone else is already taken.",
+    "author": "Oscar Wilde",
+    "category": "life"
+  },
+  {
+    "id": 109,
+    "quote": "The only source of knowledge is experience.",
+    "author": "Albert Einstein",
+    "category": "learning"
+  },
+  {
+    "id": 110,
+    "quote": "Keep your face always toward the sunshine — and shadows will fall behind you.",
+    "author": "Walt Whitman",
+    "category": "happiness"
+  },
+  {
+    "id": 111,
+    "quote": "A leader is best when people barely know he exists. When his work is done, they will say: we did it ourselves.",
+    "author": "Lao Tzu",
+    "category": "leadership"
+  },
+  {
+    "id": 112,
+    "quote": "There is nothing permanent except change.",
+    "author": "Heraclitus",
+    "category": "wisdom"
+  },
+  {
+    "id": 113,
+    "quote": "The greatest wealth is to live content with little.",
+    "author": "Plato",
+    "category": "happiness"
+  },
+  {
+    "id": 114,
+    "quote": "We are what we repeatedly do. Excellence, then, is not an act, but a habit.",
+    "author": "Aristotle",
+    "category": "success"
+  },
+  {
+    "id": 115,
+    "quote": "To improve is to change; to be perfect is to change often.",
+    "author": "Winston Churchill",
+    "category": "learning"
+  },
+  {
+    "id": 116,
+    "quote": "Any sufficiently advanced technology is indistinguishable from magic.",
+    "author": "Arthur C. Clarke",
+    "category": "programming"
+  },
+  {
+    "id": 117,
+    "quote": "The function of leadership is to produce more leaders, not more followers.",
+    "author": "Ralph Nader",
+    "category": "leadership"
+  },
+  {
+    "id": 118,
+    "quote": "Two things are infinite: the universe and human stupidity; and I'm not sure about the universe.",
+    "author": "Albert Einstein",
+    "category": "wisdom"
+  },
+  {
+    "id": 119,
+    "quote": "Happiness is when what you think, what you say, and what you do are in harmony.",
+    "author": "Mahatma Gandhi",
+    "category": "happiness"
+  },
+  {
+    "id": 120,
+    "quote": "The successful warrior is the average man, with laser-like focus.",
+    "author": "Bruce Lee",
+    "category": "success"
+  }
+]
